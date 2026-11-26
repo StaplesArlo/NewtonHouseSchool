@@ -1,0 +1,44 @@
+@using NewtonHouse.Core.Dtos.Academic
+@model List<LearningSupportUpdateDto>
+@{
+    ViewData["Title"] = "Learning Support";
+}
+
+<div class="academic-page">
+    <div class="academic-header">
+        <h1>Learning Support</h1>
+        <p>Updates from the learning-support and well-being team for @ViewBag.StudentName.</p>
+    </div>
+
+    <partial name="_AcademicHeader" />
+    <partial name="_AcademicNav" />
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="ac-card">
+            <div class="dash-card-body">
+                <p class="ac-muted">Updates from the learning support and wellbeing team will appear here.</p>
+            </div>
+        </div>
+    }
+    else
+    {
+        foreach (var u in Model.OrderByDescending(x => x.DatePosted))
+        {
+            <div class="ac-card" style="margin-bottom: 1rem;">
+                <div class="ac-card-header">
+                    <h2>@u.Title</h2>
+                    <span class="badge-ac badge-blue">@u.CategoryName</span>
+                </div>
+                <div class="ac-card-body">
+                    <div class="when">@u.SupportStaff &nbsp;|&nbsp; @u.DatePosted.ToString("dd MMM yyyy")</div>
+                    <p class="text">@u.Update</p>
+                    @if (!string.IsNullOrEmpty(u.NextSteps))
+                    {
+                        <div class="support-nextsteps"><strong>Next steps:</strong> @u.NextSteps</div>
+                    }
+                </div>
+            </div>
+        }
+    }
+</div>
