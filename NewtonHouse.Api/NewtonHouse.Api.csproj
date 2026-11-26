@@ -8,16 +8,14 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="AutoMapper" Version="16.2.0" />
-		<PackageReference Include="Azure.Core" Version="1.63.0" />
+		<PackageReference Include="AutoMapper" Version="17.0.0" />
 		<PackageReference Include="Azure.Extensions.AspNetCore.Configuration.Secrets" Version="1.5.2" />
 		<PackageReference Include="Azure.Extensions.AspNetCore.DataProtection.Blobs" Version="1.5.5" />
-		<PackageReference Include="Azure.Identity" Version="1.21.0" />
 		<PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
 		<PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.14" />
 		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
-		<PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.1" />
-		<PackageReference Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="7.1.1" />
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+		<PackageReference Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="7.1.2" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.14" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.14">
 			<PrivateAssets>all</PrivateAssets>
@@ -28,15 +26,14 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Microsoft.Identity.Client" Version="4.91.1" />
+		<PackageReference Include="Microsoft.Identity.Client" Version="4.92.0" />
 		<PackageReference Include="Microsoft.OpenApi" Version="2.12.2" />
 		<PackageReference Include="Microsoft.SqlServer.Server" Version="1.0.0" />
 		<PackageReference Include="Portable.BouncyCastle" Version="1.9.0" />
-		<PackageReference Include="QuestPDF" Version="2026.9.1" />
+		<PackageReference Include="QuestPDF" Version="2026.9.2" />
 		<PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="10.3.1" />
 		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.3.1" />
 		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.1" />
-		<PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.14" />
 	</ItemGroup>
 
 	<ItemGroup>
